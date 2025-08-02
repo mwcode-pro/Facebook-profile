@@ -1,0 +1,152 @@
+body {
+    background-color: rgb(133, 132, 132);
+}
+
+
+.facebook {
+    
+    border: 4px solid rgb(0, 0, 0);
+    width: 550px;
+    height: 775px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 160px;
+    background:  rgb(70, 69, 69) ;
+    background-size: 550px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 75);
+    border-radius: 10px;
+}
+
+
+.profile-img {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: rgb(70, 69, 69);
+    margin-left: 70px;
+    margin-top: 70px;
+}
+.facebook .img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgb(70, 69,69);
+    
+    
+}
+.profile-img2 {
+    position: relative;
+    height: 150px;
+    width: 165px;
+    border-radius: 20%;
+    background-color: rgb(70, 69, 69);
+    margin-left: 70px;
+    margin-top: 90px;
+    margin-bottom: 12px;
+    background: url(Background3.jpg);
+    border: 6px solid white;
+}
+.img2 {
+    
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20%;
+    border: 1px solid rgb(70, 69, 69);
+    
+}
+form {
+    border: 1px solid rgb(70, 69, 69);
+    background: url(Background3.jpg);
+    width: 548px;
+    height: 197px;
+    
+    
+}
+.name {
+    color: white;
+    margin-left: 30px;
+    margin-bottom: 0px;
+}
+.friends {
+    color: white;
+    margin-left: 40px;
+    margin-top: 4px;
+    margin-bottom: 0px;
+    
+
+}
+.des1 {
+    color: white;
+    margin-left: 22px;
+    margin-bottom: 0px;
+}
+.des2 {
+    color: white;
+    margin-left: 22px;
+    margin-top: 0px;
+    margin-bottom: 4px;
+}
+button {
+    background-color:rgba(45, 126, 231) ;
+    color: white;
+    width: 190px;
+    height: 40px;
+    margin-left: 2px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.b2 {
+    width: 80px;
+}
+.details {
+    color: white;
+    font-size: 26px;
+    margin-left: 25px;
+    
+}
+.info {
+    color: white;
+    margin-left: 25px;
+    font-size: 20px;
+    
+
+}
+.on {
+    border: 1px solid greenyellow;
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+    margin-left: 120px;
+    margin-bottom: 20px;
+}
+.hr {
+    border: 1px solid rgba(0, 0, 0, 0.123);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0);
+}
+.hh {
+    color: white;
+    text-align: center;
+    
+}
+.info1 {
+    color: white;
+    margin-left: 25px;
+    font-size: 20px;
+    margin-bottom: 60px;
+}
+.hhh2 {
+    width: 60px;
+    height: 2px;
+    margin-left: 44px;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 6px;
+}
+.main {
+    margin-bottom: 0px;
+}
